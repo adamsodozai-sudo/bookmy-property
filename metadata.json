@@ -1,0 +1,7 @@
+{
+  "name": "Book My Property",
+  "description": "A global rental platform for properties, hotel rooms, and high-value assets, connecting owners with clients worldwide.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

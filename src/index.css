@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-headline: "Lexend", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-premium: "Playfair Display", serif;
+  
+  --color-primary: #d32f2f;
+  --color-primary-container: #ef5350;
+  --color-on-primary: #ffffff;
+  --color-surface-bright: #fffcfc;
+  --color-surface-container-low: #fdf2f2;
+  --color-surface-container: #fce8e8;
+  --color-surface-container-high: #f9dcdc;
+  --color-surface-container-highest: #f4cfcf;
+  --color-on-surface: #1a1b22;
+  --color-on-surface-variant: #454652;
+  --color-outline-variant: #c5c5d4;
+  --color-tertiary: #004e11;
+  --color-tertiary-fixed: #94f990;
+  --color-on-tertiary-fixed-variant: #005313;
+}
+
+@layer base {
+  body {
+    @apply font-body bg-surface-bright text-on-surface antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-headline;
+  }
+}
